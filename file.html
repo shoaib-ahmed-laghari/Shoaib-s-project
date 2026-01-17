@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUKKUR CMS - Official Portal</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="file-style.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">SUKKUR<span>CMS</span></a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-menu" id="nav-list">
+                <a href="complain.html">Home</a>
+                <a href="status.html">Track Status</a>
+                <a href="services.html">Services</a>
+                <a href="file.html">File Complaint</a>
+                <a href="department.html">Departments</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content animate__animated animate__fadeInUp">
+            <h1>Your Voice, Our Action</h1>
+            <p>Empowering the citizens of Sukkur to report civic issues and build a smarter city together.</p>
+            <a href="#portal" class="btn-main">File a Complaint Now</a>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-item">
+            <h2><span class="counter" data-target="15000">0</span>+</h2>
+            <p>Complaints Resolved</p>
+        </div>
+        <div class="stat-item">
+            <h2><span class="counter" data-target="98">0</span>%</h2>
+            <p>Satisfaction Rate</p>
+        </div>
+        <div class="stat-item">
+            <h2><span class="counter" data-target="24">0</span>h</h2>
+            <p>Average Response</p>
+        </div>
+    </section>
+
+    <section class="main-portal" id="portal">
+        <div class="form-container">
+            <h2>Register Your Complaint</h2>
+            <form id="complaintForm">
+                <div class="input-grid">
+                    <div class="field">
+                        <label>Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="field">
+                        <label>Contact Number</label>
+                        <input type="tel" id="phone" placeholder="+92 XXX XXXXXXX" required>
+                    </div>
+                    <div class="field full-width">
+                        <label>Locality / Area</label>
+                        <select id="area" required>
+                            <option value="">Select your area</option>
+                            <option>Military Road</option>
+                            <option>Sukkur Barrage</option>
+                            <option>Minara Road</option>
+                            <option>Rohri</option>
+                        </select>
+                    </div>
+                    <div class="field full-width">
+                        <label>Issue Category</label>
+                        <select id="category" required>
+                            <option value="">Choose issue type</option>
+                            <option>Water & Sanitation</option>
+                            <option>Waste Management</option>
+                            <option>Encroachment</option>
+                        </select>
+                    </div>
+                    <div class="field full-width">
+                        <label>Description</label>
+                        <textarea id="desc" rows="4" placeholder="Details..." required></textarea>
+                    </div>
+                    <div class="field full-width">
+                        <label>Evidence (Optional)</label>
+                        <div class="upload-area" onclick="document.getElementById('fileInput').click()">
+                            <i class="fas fa-camera-retro fa-2x"
+                                style="color: var(--primary); margin-bottom: 10px;"></i>
+                            <p id="uploadText">Click to upload photo</p>
+                            <input type="file" id="fileInput" hidden accept="image/*" onchange="previewImage(this)">
+                            <img id="previewImg">
+                        </div>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">SUBMIT COMPLAINT</button>
+            </form>
+        </div>
+
+        <div class="sidebar">
+            <div class="info-box">
+                <h3>Process Workflow</h3>
+                <p><i class="fas fa-check-circle"></i> Submission</p>
+                <p><i class="fas fa-check-circle"></i> Review</p>
+                <p><i class="fas fa-check-circle"></i> Resolution</p>
+            </div>
+            <div class="contact-box">
+                <h3>Emergency Helpline</h3>
+                <h1 style="color: #d32f2f; font-size: 40px;">1122</h1>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo">SUKKUR<span>CMS</span></a>
+                <p>Official digital portal for Sukkur District Administration. Humara maqsad shehr ki taraqqi aur awaam
+                    ki shikayaat ka bar-waqt azala karna hai.</p>
+                <div class="social-links" style="display: flex; gap: 15px;">
+                    <a href="#" style="color: white; font-size: 20px;"><i class="fab fa-facebook"></i></a>
+                    <a href="#" style="color: white; font-size: 20px;"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="color: white; font-size: 20px;"><i class="fab fa-instagram"></i></a>
+                    <a href="#" style="color: white; font-size: 20px;"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Access</h4>
+                <ul>
+                    <li><a href="complain.html">Home</a></li>
+                    <li><a href="status.html">Track Status</a></li>
+                    <li><a href="file.html">File Complaint</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Departments</h4>
+                <ul>
+                    <li><a href="#">Municipal Corp.</a></li>
+                    <li><a href="#">Health Dept</a></li>
+                    <li><a href="#">Education Board</a></li>
+                    <li><a href="#">Water & Sewage</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Contact Us</h4>
+                <ul class="contact-info">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>DC Office, Sukkur</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>help@sukkurcms.gov.pk</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>+92-71-1234567</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sukkur Digital Empowerment Cell | All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-card">
+            <i class="fas fa-check-circle fa-5x" style="color: var(--accent);"></i>
+            <h2>Submitted!</h2>
+            <p>Save your Tracking ID:</p>
+            <span class="track-id" id="trackID">SUK-XXXXX</span>
+            <button onclick="closeModal()" class="submit-btn">Continue</button>
+        </div>
+    </div>
+
+    <script src="file-script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sukkur Smart City CMS | Advanced Citizen Portal</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">SUKKUR<span>CMS</span></a>
+
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <nav class="nav-menu" id="nav-list">
+                <a href="complain.html">Home</a>
+                <a href="status.html">Track Status</a>
+                <a href="services.html">Services</a>
+                <a href="file.html">File Complaint</a>
+                <a href="department.html">Departments</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="animate__animated animate__fadeInLeft">Smarter Sukkur,<br>Better Life.</h1>
+                <p>Digital Empowerment Cell ke zariye ab aapka har masla hoga foran hal. Join the revolution of transparency and accountability in Sukkur City.</p>
+                <div class="hero-btns">
+                    <a href="#complaint" class="btn btn-accent">
+                        <i class="fas fa-plus-circle"></i> New Complaint
+                    </a>
+                    <a href="#track" class="btn btn-outline">
+                        <i class="fas fa-search"></i> Track Application
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-wrap">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-bg" style="background-image: url('https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?q=80&w=800');"></div>
+                    <div class="feature-overlay">
+                        <i class="fas fa-bolt"></i>
+                        <h2>75-7500</h2>
+                        <h3>Action Squad</h3>
+                        <p>A specialized squad that reviews your complaint within 24 hours and initiates on ground action immediately.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-bg" style="background-image: url('https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=800');"></div>
+                    <div class="feature-overlay">
+                        <h2>100%</h2>
+                        <h3>Transparency</h3>
+                        <p>Publicly accessible tracking for every complaint. Experience real-time transparency by seeing the live status of your application at every stage.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-bg" style="background-image: url('https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=800');"></div>
+                    <div class="feature-overlay">
+                        <i class="fas fa-headset"></i>
+                        <h2>Live</h2>
+                        <h3>24/7 Support</h3>
+                        <p>The Citizen Helpline is always online. Whether through our Mobile App, Web portal, or Phone, we are always within your reach.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-bar section-padding">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-check-double"></i></div>
+                    <h4 class="counter" data-target="28500">0</h4>
+                    <p>Issues Resolved</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-smile-beam"></i></div>
+                    <h4 class="counter" data-target="96">0</h4>
+                    <p>Satisfaction %</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-map-marked"></i></div>
+                    <h4 class="counter" data-target="15">0</h4>
+                    <p>Admin Zones</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-clock"></i></div>
+                    <h4>48h</h4>
+                    <p>Avg. Response</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="complaint" class="complaint-section section-padding">
+        <div class="container">
+            <div class="complaint-container">
+                <div class="complaint-info">
+                    <span>Citizen Portal</span>
+                    <h2>Register Your Voice</h2>
+                    <p>No matter the issue—be it water scarcity, road blockages, or faulty street lights—report it to us and get it resolved.</p>
+                    
+                    <div class="step-list">
+                        <div class="step-item">
+                            <div class="step-num">1</div>
+                            <div>
+                                <h4>Fill Details</h4>
+                                <p>Enter your name and contact information accurately for seamless communication.</p>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-num">2</div>
+                            <div>
+                                <h4>Upload Evidence</h4>
+                                <p>Upload photos or videos for better assessment and quicker action.</p>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-num">3</div>
+                            <div>
+                                <h4>Track & Solve</h4>
+                                <p>Use your Unique Tracking ID to monitor real-time progress.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-box">
+                    <form id="cmsForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Full Name</label>
+                                <input type="text" class="form-control" placeholder="Enter Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>CNIC Number</label>
+                                <input type="text" class="form-control" placeholder="45203-XXXXXXX-X" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" class="form-control" placeholder="0300-XXXXXXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Area / UC</label>
+                                <select class="form-control">
+                                    <option>Select Your Area</option>
+                                    <option>Sukkur Zone A</option>
+                                    <option>Sukkur Zone B</option>
+                                    <option>Rohri City</option>
+                                    <option>Pano Akil</option>
+                                </select>
+                            </div>
+                            <div class="form-group full">
+                                <label>Complaint Category</label>
+                                <select class="form-control">
+                                    <option>Water & Sewerage</option>
+                                    <option>Street Lights</option>
+                                    <option>Waste Management</option>
+                                    <option>Illegal Encroachments</option>
+                                    <option>Health & Education</option>
+                                </select>
+                            </div>
+                            <div class="form-group full">
+                                <label>Describe Your Issue</label>
+                                <textarea class="form-control" placeholder="Detailed explanation..."></textarea>
+                            </div>
+                            <div class="form-group full">
+                                <button type="submit" class="btn btn-accent" style="width: 100%;">
+                                    Submit Complaint Now
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section section-padding">
+        <div class="section-title">
+            <span>Our Expertise</span>
+            <h2>Departmental Services</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card srv-water">
+                <div class="service-overlay">
+                    <i class="fas fa-tint"></i>
+                    <h3>Water Supply</h3>
+                    <p>Addressing clean water scarcity and urgent pipeline repair needs.</p>
+                </div>
+            </div>
+            <div class="service-card srv-sanitation">
+                <div class="service-overlay">
+                    <i class="fas fa-trash"></i>
+                    <h3>Sanitation</h3>
+                    <p>Cleaner streets through efficient waste management reporting.</p>
+                </div>
+            </div>
+            <div class="service-card srv-infra">
+                <div class="service-overlay">
+                    <i class="fas fa-road"></i>
+                    <h3>Infrastructure</h3>
+                    <p>Road infrastructure maintenance and rapid pothole repair services.</p>
+                </div>
+            </div>
+            <div class="service-card srv-lights">
+                <div class="service-overlay">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Street Lights</h3>
+                    <p>Resolving street light outages and electrical faults across the city.</p>
+                </div>
+            </div>
+            <div class="service-card srv-health">
+                <div class="service-overlay">
+                    <i class="fas fa-shield-virus"></i>
+                    <h3>Public Health</h3>
+                    <p>Anti-dengue spray and hospital hygiene monitoring.</p>
+                </div>
+            </div>
+            <div class="service-card srv-edu">
+                <div class="service-overlay">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Education</h3>
+                    <p>Infrastructure development and facility improvements for GOVT schools.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="emergency-banner">
+        <div class="container">
+            <div class="emergency-flex">
+                <div class="emergency-text">
+                    <h2>Immediate Danger?</h2>
+                    <p>For life-threatening emergencies, call us immediately.</p>
+                </div>
+                <a href="tel:1122" class="emergency-btn">
+                    <i class="fas fa-phone-volume"></i> 1122
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="logo">SUKKUR<span>CMS</span></a>
+                    <p>Official digital portal for Sukkur District Administration. Dedicated to city development and public convenience.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Access</h4>
+                    <ul>
+                        <li><a href="complain.html">Home</a></li>
+                        <li><a href="status.html">Track Status</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="file.html">File Complaint</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Departments</h4>
+                    <ul>
+                        <li><a href="#">Municipal Corporation</a></li>
+                        <li><a href="#">Health Dept</a></li>
+                        <li><a href="#">Education Board</a></li>
+                        <li><a href="#">Social Welfare</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> DC Office, Sukkur</li>
+                        <li><i class="fas fa-envelope"></i> help@sukkurcms.gov.pk</li>
+                        <li><i class="fas fa-phone"></i> +92-71-1234567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sukkur Digital Empowerment Cell | All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

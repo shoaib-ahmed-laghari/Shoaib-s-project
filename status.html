@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Tracking Portal | Sukkur Smart City</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;300;400;500;600;700;800;900&family=Montserrat:wght@700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="status-style.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">SUKKUR<span>CMS</span></a>
+
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <nav class="nav-menu" id="nav-list">
+                <a href="complain.html">Home</a>
+                <a href="status.html">Track Status</a>
+                <a href="services.html">Services</a>
+                <a href="file.html">File Complaint</a>
+                <a href="department.html">Departments</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content animate__animated animate__fadeIn">
+            <h1>Track Your Request<br>In Real-Time</h1>
+            <p>Empowering the citizens of Sukkur with digital transparency and efficient governance tracking systems.
+            </p>
+
+            <div class="search-engine-box">
+                <div class="input-wrapper">
+                    <i class="fas fa-search-location"></i>
+                    <input type="text" id="trackingID" placeholder="Enter Reference Number (e.g., SUK-88290)...">
+                </div>
+                <button class="btn-track" onclick="startTracking()">
+                    <span>INITIATE SEARCH</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="result-container animate__animated animate__fadeIn" id="trackingResult">
+        <div class="main-dashboard-grid">
+
+            <div class="card-detailed">
+                <div class="card-banner">
+                    <div>
+                        <span class="status-pill" id="displayStatus">Processing</span>
+                        <h2 style="color: white; font-size: 35px; margin-top: 15px;" id="displayID">SUK-XXXXX</h2>
+                    </div>
+                    <div style="text-align: right; color: white;">
+                        <p style="font-weight: 800; font-size: 18px;">Complaint Type: Infrastructure</p>
+                        <p style="opacity: 0.8;">Ref: SDC-992-2026</p>
+                    </div>
+                </div>
+
+                <div class="timeline-box">
+                    <div class="timeline-item done">
+                        <div class="icon-circle"><i class="fas fa-file-signature"></i></div>
+                        <div class="timeline-content">
+                            <h3>Complaint Filed Successfully</h3>
+                            <p>Request received via the Smart City Digital Portal and assigned a unique ID.</p>
+                            <span class="timeline-date">JAN 12, 2026 - 09:00 AM</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item done">
+                        <div class="icon-circle"><i class="fas fa-user-check"></i></div>
+                        <div class="timeline-content">
+                            <h3>Officer Assigned</h3>
+                            <p>Assigned to the Department of Works & Services, Sukkur Division.</p>
+                            <span class="timeline-date">JAN 12, 2026 - 11:45 AM</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item active">
+                        <div class="icon-circle"><i class="fas fa-tools"></i></div>
+                        <div class="timeline-content">
+                            <h3>Work In Progress</h3>
+                            <p>Field team is currently working on-site to resolve the reported issue.</p>
+                            <span class="timeline-date">UPDATE: JAN 14, 2026</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="icon-circle"><i class="fas fa-clipboard-check"></i></div>
+                        <div class="timeline-content">
+                            <h3>Quality Inspection</h3>
+                            <p>Once work is finished, an inspector will verify the resolution.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="icon-circle"><i class="fas fa-check-double"></i></div>
+                        <div class="timeline-content">
+                            <h3>Ticket Closed</h3>
+                            <p>Resolution confirmed. Citizen feedback will be requested.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 30px;">
+                <div class="card-detailed" style="padding: 40px; background: var(--primary); color: white;">
+                    <h3 style="color: var(--accent); margin-bottom: 20px;">Assigned Officer</h3>
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <img src="https://i.pravatar.cc/100?img=12"
+                            style="width: 70px; border-radius: 15px; border: 3px solid var(--accent);" alt="Officer">
+                        <div>
+                            <p style="font-weight: 800; font-size: 18px;">Engr. Bilal Shah</p>
+                            <p style="font-size: 14px; opacity: 0.8;">Executive Engineer, SMC</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-detailed"
+                    style="padding: 40px; background: url('https://images.unsplash.com/photo-1577412647305-991150c7d163?q=80&w=800') center/cover;">
+                    <div style="background: rgba(255,255,255,0.9); padding: 30px; border-radius: 20px;">
+                        <h4 style="color: var(--primary); margin-bottom: 15px;">Need Assistance?</h4>
+                        <p style="color: #444; font-size: 14px;">Contact the helpline for urgent escalations regarding
+                            your case.</p>
+                        <a href="#"
+                            style="display: block; margin-top: 20px; font-weight: 900; color: var(--primary); font-size: 24px; text-decoration: none;">
+                            <i class="fas fa-phone-volume"></i> 1122
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo">SUKKUR<span>CMS</span></a>
+                <p>Official digital portal for Sukkur District Administration. Humara maqsad shehr ki taraqqi aur awaam
+                    ki shikayaat ka bar-waqt azala karna hai.</p>
+                <div class="social-links" style="display: flex; gap: 15px;">
+                    <a href="#" style="color: white; font-size: 20px;"><i class="fab fa-facebook"></i></a>
+                    <a href="#" style="color: white; font-size: 20px;"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="color: white; font-size: 20px;"><i class="fab fa-instagram"></i></a>
+                    <a href="#" style="color: white; font-size: 20px;"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Access</h4>
+                <ul>
+                    <li><a href="complain.html">Home</a></li>
+                    <li><a href="status.html">Track Status</a></li>
+                    <li><a href="file.html">File Complaint</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Departments</h4>
+                <ul>
+                    <li><a href="#">Municipal Corp.</a></li>
+                    <li><a href="#">Health Dept</a></li>
+                    <li><a href="#">Education Board</a></li>
+                    <li><a href="#">Water & Sewage</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Contact Us</h4>
+                <ul class="contact-info">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>DC Office, Sukkur</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>help@sukkurcms.gov.pk</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>+92-71-1234567</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sukkur Digital Empowerment Cell | All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="status-script.js"></script>
+
+</body>
+
+</html>

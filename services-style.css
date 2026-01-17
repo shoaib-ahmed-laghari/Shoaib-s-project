@@ -1,0 +1,366 @@
+  /* ==========================================================================
+           1. VARIABLES & RESET (Colors aur Basic Setup)
+           ========================================================================== */
+  :root {
+      --primary: #004d40;
+      --primary-light: #00796b;
+      --primary-dark: #00251a;
+      --accent: #00ffa2;
+      /* Neon Green */
+      --accent-dark: #00c87f;
+      --secondary: #ffc107;
+      --dark: #001219;
+      --white: #ffffff;
+      --glass: rgba(0, 77, 64, 0.2);
+      --transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      cursor: none;
+      /* Custom cursor ke liye default hide kiya */
+  }
+
+  body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--primary-dark);
+      color: var(--white);
+      overflow-x: hidden;
+  }
+
+  /* ==========================================================================
+           2. CUSTOM COMPONENTS (Cursor, Glass Cards, Buttons)
+           ========================================================================== */
+  #cursor {
+      width: 20px;
+      height: 20px;
+      border: 2px solid var(--accent);
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      transition: transform 0.1s ease;
+      background: rgba(0, 255, 162, 0.1);
+  }
+
+  section {
+      padding: 120px 0;
+      position: relative;
+      background-attachment: fixed;
+      background-position: center;
+      background-size: cover;
+  }
+
+  .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(rgba(0, 37, 26, 0.85), rgba(0, 18, 25, 0.95));
+      z-index: 1;
+  }
+
+  .container {
+      position: relative;
+      z-index: 2;
+  }
+
+  .glass-card {
+      background: var(--glass);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 30px;
+      transition: var(--transition);
+  }
+
+  .btn-action {
+      display: inline-block;
+      padding: 18px 45px;
+      background: var(--accent) !important;
+      color: var(--primary-dark) !important;
+      border-radius: 50px;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      transition: var(--transition);
+      box-shadow: 0 10px 20px rgba(0, 255, 162, 0.2);
+  }
+
+  .btn-action:hover {
+      background: var(--white) !important;
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 255, 162, 0.5);
+  }
+
+  /* ==========================================================================
+           3. HEADER & NAVIGATION
+           ========================================================================== */
+  header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 25px 0;
+      transition: var(--transition);
+  }
+
+  header.sticky {
+      background: rgba(0, 37, 26, 0.98);
+      padding: 15px 0;
+      backdrop-filter: blur(10px);
+  }
+
+  .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+  }
+
+  .logo {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 30px;
+      font-weight: 900;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: -1px;
+  }
+
+  .logo span {
+      color: var(--accent);
+  }
+
+  .nav-menu {
+      display: flex;
+      gap: 35px;
+  }
+
+  .nav-menu a {
+      color: var(--white);
+      font-size: 15px;
+      font-weight: 500;
+      text-decoration: none;
+      position: relative;
+      transition: 0.3s;
+  }
+
+  .nav-menu a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -5px;
+      left: 0;
+      background: var(--accent);
+      transition: 0.3s;
+  }
+
+  .nav-menu a:hover::after {
+      width: 100%;
+  }
+
+  /* Mobile Menu Styles */
+  .menu-toggle {
+      display: none;
+      font-size: 1.5rem;
+      color: white;
+      cursor: pointer;
+  }
+
+  @media (max-width: 768px) {
+      .menu-toggle {
+          display: block;
+      }
+
+      .nav-menu {
+          position: absolute;
+          top: 100%;
+          left: -100%;
+          width: 100%;
+          background-color: #1a1a1a;
+          flex-direction: column;
+          transition: 0.4s all ease-in-out;
+          z-index: 9999;
+          padding: 20px 0;
+      }
+
+      .nav-menu.active {
+          left: 0;
+      }
+
+      .nav-menu a {
+          color: white !important;
+          padding: 15px;
+          text-align: center;
+          border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+  }
+
+  /* ==========================================================================
+           4. SECTIONS STYLING (Hero, Stats, Roadmap, Gallery)
+           ========================================================================== */
+
+  /* Hero Section */
+  #hero {
+      height: 100vh;
+      background-image: url('https://images.unsplash.com/photo-1449824913935-59a10b8d2000?q=80&w=2000');
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+  }
+
+  .typewriter {
+      font-size: 1.5rem;
+      color: var(--secondary);
+      font-weight: 600;
+  }
+
+  /* Stats */
+  .stat-box h2 {
+      font-size: 4rem;
+      font-weight: 800;
+      color: var(--accent) !important;
+  }
+
+  /* Roadmap */
+  .roadmap-item {
+      border-left: 3px solid var(--accent);
+      padding-left: 30px;
+      margin-bottom: 40px;
+      position: relative;
+  }
+
+  .roadmap-item::before {
+      content: '';
+      position: absolute;
+      left: -11px;
+      top: 0;
+      width: 20px;
+      height: 20px;
+      background: var(--accent);
+      border-radius: 50%;
+  }
+
+  /* Gallery */
+  .gallery-img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 15px;
+      filter: grayscale(100%);
+      transition: var(--transition);
+  }
+
+  .gallery-img:hover {
+      filter: grayscale(0%);
+      transform: scale(1.05);
+  }
+
+  /* Form Controls */
+  .form-control:focus,
+  .form-select:focus {
+      border-color: var(--accent) !important;
+      box-shadow: 0 0 15px rgba(0, 255, 162, 0.3);
+  }
+
+  /* ==========================================================================
+           5. FOOTER
+           ========================================================================== */
+  footer {
+      background: var(--primary-dark);
+      color: var(--white);
+      padding: 100px 0 30px;
+  }
+
+  .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      gap: 60px;
+      margin-bottom: 80px;
+  }
+
+  .footer-about .logo {
+      margin-bottom: 30px;
+      display: block;
+  }
+
+  .footer-about p {
+      opacity: 0.7;
+      margin-bottom: 30px;
+  }
+
+  .social-links {
+      display: flex;
+      gap: 15px;
+  }
+
+  .social-links a {
+      width: 45px;
+      height: 45px;
+      background: rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      transition: 0.3s;
+      text-decoration: none;
+      color: white;
+  }
+
+  .social-links a:hover {
+      background: var(--accent);
+      color: var(--primary-dark);
+  }
+
+  .footer-links h4 {
+      font-size: 20px;
+      margin-bottom: 30px;
+      color: var(--accent);
+  }
+
+  .footer-links ul {
+      list-style: none;
+      padding: 0;
+  }
+
+  .footer-links li {
+      margin-bottom: 15px;
+  }
+
+  .footer-links a {
+      opacity: 0.7;
+      transition: 0.3s;
+      text-decoration: none;
+      color: whitesmoke;
+  }
+
+  .footer-links a:hover {
+      opacity: 1;
+      color: var(--accent);
+      padding-left: 10px;
+  }
+
+  .footer-bottom {
+      padding-top: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      text-align: center;
+      font-size: 14px;
+      opacity: 0.5;
+  }
+
+  @media (max-width: 992px) {
+      .footer-grid {
+          grid-template-columns: 1fr 1fr;
+      }
+  }
+
+  @media (max-width: 576px) {
+      .footer-grid {
+          grid-template-columns: 1fr;
+      }
+  }
