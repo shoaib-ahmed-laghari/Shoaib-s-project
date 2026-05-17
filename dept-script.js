@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const header = document.querySelector('#header');
     const mobileMenu = document.querySelector('#mobile-menu');
     const navList = document.querySelector('#nav-list');
-
+)
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
             header.classList.add('sticky');
@@ -109,22 +109,3 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     });
-
-
-//     /* ===============================
-//        5. FOOTER INTERACTIONS
-//     =============================== */
-//     const contactItems = document.querySelectorAll('.footer-contact-item');
-
-//     contactItems.forEach(item => {
-//         const icon = item.querySelector('i');
-//         item.addEventListener('mouseenter', () => {
-//             icon.style.transform = 'scale(1.2)';
-//             icon.style.transition = '0.3s';
-//         });
-//         item.addEventListener('mouseleave', () => {
-//             icon.style.transform = 'scale(1)';
-//         });
-//     });
-
-// });
